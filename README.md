@@ -1,3 +1,11 @@
+
+> [!CAUTION]
+> This project is archived and no longer maintained. I would recommend using to a static site generator instead.
+
+
+<br><br><br>
+<br><br><br>
+
 <div align="center">
 
 # PineDocs
